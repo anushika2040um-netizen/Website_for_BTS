@@ -1,0 +1,87 @@
+h1{
+    background-color: rgb(236, 156, 200);
+    font-family:cursive;
+    letter-spacing:10px;
+}
+h2{
+    color:purple;
+    text-align: center;
+}
+p{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+a{
+    color:purple;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+}
+body{
+    margin: 0;
+  min-height: 100vh;
+  /* Smooth purple gradient */
+  background: linear-gradient(135deg, #efe9f3 0%, #e4d2f1 50%, #d8c0ee 100%);
+  background-attachment: fixed;
+}
+.box1{
+    width:300px;
+    height:300px;
+    padding:5px;
+    border:3px solid rgb(112, 6, 112);
+    margin:5px;
+    
+}
+.box2{
+    width:200px;
+    height:auto;
+    display:flex;
+    flex-direction: column;
+    padding:5px;
+    border:3px solid rgb(112, 6, 112);
+    margin:20px;
+    align-items: center;
+    
+}
+.grid-container{
+    display:grid;
+    grid-template-columns: repeat(5,auto);
+    gap:5px;
+    justify-content:center;
+}
+.name {
+  margin: 8px 0 0 0;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+}
+body {
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  border: 15px solid transparent;
+  border-image: linear-gradient(45deg, #700670, #e0aaff, #700670) 1;
+  background-image:url('background logo.png');
+}
+.songs-container {
+  display: flex;
+  justify-content:center; /* Centers the whole list block horizontally */
+}
+
+.songs-container ul {
+  text-align:left; /* Keeps text aligned relative to the bullet points */
+  color: purple;    /* Matches your existing style */
+}
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style-position: inside;
+  padding: 0;
+}
+
+li {
+  margin-left: 25px; /* Adds space before each bullet point */
+}
